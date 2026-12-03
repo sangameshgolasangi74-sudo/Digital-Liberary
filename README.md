@@ -1,6 +1,6 @@
 # Digital Library
 
-**Digital Library – Your Digital Library, Buying, Borrowing and Book Exchange Platform**
+**Your Digital Library – Buying, Borrowing and Book Exchange Platform**
 
 Digital Library is a platform designed to connect book readers, buyers, sellers and borrowers in one place.
 
@@ -30,6 +30,7 @@ Digital Library is a platform designed to connect book readers, buyers, sellers 
 ## Run Locally
 
 ### Prerequisites
+
 - Node.js
 - npm
 
@@ -41,9 +42,11 @@ npm install
 
 ### Start development server
 
-Before the first run, set `ADMIN_EMAIL` and `ADMIN_PASSWORD` in your local `.env` file. Keep `.env` private and never commit credentials.
+Configure your local `.env` file with the required environment variables.
 
-For password-reset email, configure `SMTP_USER` and `SMTP_PASS` in `.env`. Use a Google App Password, not your Gmail login password. For Render deployments, set these values in the service's Environment settings; a local `.env` file is not deployed automatically.
+For password-reset email, configure `SMTP_USER` and `SMTP_PASS` using a Google App Password.
+
+For Render deployments, configure these values in the service's Environment settings. Local `.env` files are not deployed automatically.
 
 ```bash
 npm run dev
